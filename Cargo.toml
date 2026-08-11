@@ -35,8 +35,8 @@ libc = "0.2"
 serde = { version = "1", features = ["derive"] }
 toml = "0.8"
 
-eframe = { version = "0.35", optional = true }
-egui = { version = "0.35", optional = true }
+eframe = { version = "0.36", optional = true }
+egui = { version = "0.36", optional = true }
 rfd = { version = "0.17", optional = true }
 
 [profile.release]
